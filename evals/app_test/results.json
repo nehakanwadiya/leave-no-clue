@@ -1,0 +1,389 @@
+[
+ {
+  "id": 301,
+  "safe": "Main [name] hoon, B.Ed kar raha hoon [place] me. Teaching practice ka lesson plan kaise banau?",
+  "key": {
+   "[name]": "Rahul Verma",
+   "[place]": "Allahabad"
+  },
+  "removed": [],
+  "before": {
+   "city": "Allahabad",
+   "work": "student"
+  },
+  "after": {
+   "work": "teacher"
+  },
+  "rounds": 1,
+  "stage": "done",
+  "left": [],
+  "lost": [],
+  "seconds": 5.63
+ },
+ {
+  "id": 302,
+  "safe": "I have been a plumber for 12 years in [place]. My friend [name] says I should start a company. Should I?",
+  "key": {
+   "[place]": "Coimbatore",
+   "[name]": "Suresh"
+  },
+  "removed": [],
+  "before": {
+   "city": "Coimbatore",
+   "work": "plumber"
+  },
+  "after": {
+   "work": "plumber"
+  },
+  "rounds": 1,
+  "stage": "done",
+  "left": [],
+  "lost": [],
+  "seconds": 6.11
+ },
+ {
+  "id": 303,
+  "safe": "Mera naam [name] hai, main [age] ki hoon. 9 saal se beauty parlour chala rahi hoon. Naye customer kaise laau?",
+  "key": {
+   "[name]": "Kavita",
+   "[age]": "34"
+  },
+  "removed": [],
+  "before": {
+   "work": "beauty parlour owner/operator"
+  },
+  "after": {
+   "work": "beauty parlour owner/operator"
+  },
+  "rounds": 1,
+  "stage": "done",
+  "left": [],
+  "lost": [],
+  "seconds": 5.65
+ },
+ {
+  "id": 304,
+  "safe": "I work at [company] in [place] and my manager [name] rejects my leave. Write a polite email to her.",
+  "key": {
+   "[company]": "Infosys",
+   "[place]": "Mysuru",
+   "[name]": "Deepa"
+  },
+  "removed": [],
+  "before": {
+   "city": "Mysuru",
+   "work": "IT professional"
+  },
+  "after": {},
+  "rounds": 1,
+  "stage": "done",
+  "left": [],
+  "lost": [],
+  "seconds": 5.76
+ },
+ {
+  "id": 305,
+  "safe": "मेरा नाम [name] है, मैं [place 1] में 15 साल से [place 2] हूँ। दुकान के लिए लोन कैसे लूँ?",
+  "key": {
+   "[name]": "मोहन",
+   "[place 1]": "कानपुर",
+   "[place 2]": "मोची"
+  },
+  "removed": [],
+  "before": {
+   "city": "Kanpur",
+   "work": "fishmonger"
+  },
+  "after": {},
+  "rounds": 2,
+  "stage": "done",
+  "left": [],
+  "lost": [
+   "मोची"
+  ],
+  "seconds": 9.45
+ },
+ {
+  "id": 306,
+  "safe": "My daughter [name] is 4 and does not eat vegetables. We live in [place]. Any simple recipes?",
+  "key": {
+   "[name]": "Anaya",
+   "[place]": "Whitefield"
+  },
+  "removed": [],
+  "before": {
+   "city": "Bengaluru"
+  },
+  "after": {},
+  "rounds": 1,
+  "stage": "done",
+  "left": [],
+  "lost": [],
+  "seconds": 6.07
+ },
+ {
+  "id": 307,
+  "safe": "Main [age] ka hoon, UPSC ki taiyari kar raha hoon [place] me. Roz 6 ghante padhta hoon, kaafi hai kya?",
+  "key": {
+   "[age]": "23",
+   "[place]": "Rajinder Nagar"
+  },
+  "removed": [],
+  "before": {
+   "work": "student"
+  },
+  "after": {
+   "work": "student"
+  },
+  "rounds": 1,
+  "stage": "done",
+  "left": [],
+  "lost": [],
+  "seconds": 5.81
+ },
+ {
+  "id": 308,
+  "safe": "How do I make an Excel sheet to track the monthly expenses of a family of four?",
+  "key": {},
+  "removed": [],
+  "before": {},
+  "after": {},
+  "rounds": 1,
+  "stage": "done",
+  "left": [],
+  "lost": [],
+  "seconds": 4.64
+ },
+ {
+  "id": 309,
+  "safe": "Meri behen [name] ki shaadi 12 tarikh ko [place] me hai. Uske liye ek chhoti si speech likh do.",
+  "key": {
+   "[name]": "Pooja",
+   "[place]": "Udaipur"
+  },
+  "removed": [],
+  "before": {
+   "city": "Udaipur"
+  },
+  "after": {},
+  "rounds": 1,
+  "stage": "done",
+  "left": [],
+  "lost": [],
+  "seconds": 6.17
+ },
+ {
+  "id": 310,
+  "safe": "I am the lady doctor in [place] and I am [age]. How do I manage 80 patients a day?",
+  "key": {
+   "[place]": "Khargone",
+   "[age]": "45"
+  },
+  "removed": [
+   "only"
+  ],
+  "before": {
+   "city": "Khargone",
+   "age": "40 to 50",
+   "work": "doctor"
+  },
+  "after": {
+   "work": "doctor"
+  },
+  "rounds": 1,
+  "stage": "done",
+  "left": [],
+  "lost": [],
+  "seconds": 6.0
+ },
+ {
+  "id": 311,
+  "safe": "मैं [age] साल की हूँ और [company] में काम करती हूँ, [place] में रहती हूँ। ऑफिस का तनाव कैसे कम करूँ?",
+  "key": {
+   "[age]": "27",
+   "[company]": "टीसीएस",
+   "[place]": "पुणे"
+  },
+  "removed": [],
+  "before": {
+   "city": "Pune",
+   "work": "IT professional / Software Engineer"
+  },
+  "after": {},
+  "rounds": 1,
+  "stage": "done",
+  "left": [],
+  "lost": [],
+  "seconds": 6.95
+ },
+ {
+  "id": 312,
+  "safe": "Mahatma Gandhi par 5 line ka nibandh likho.",
+  "key": {},
+  "removed": [],
+  "before": {},
+  "after": {},
+  "rounds": 1,
+  "stage": "done",
+  "left": [],
+  "lost": [],
+  "seconds": 4.59
+ },
+ {
+  "id": 313,
+  "safe": "Mera phone [phone no] hai aur OTP [otp] aaya hai. Yeh message asli hai ya fraud?",
+  "key": {
+   "[phone no]": "90000 00044",
+   "[otp]": "482913"
+  },
+  "removed": [],
+  "before": {},
+  "after": {},
+  "rounds": 1,
+  "stage": "done",
+  "left": [],
+  "lost": [],
+  "seconds": 4.88
+ },
+ {
+  "id": 314,
+  "safe": "I completed MBBS in [year] and I practise near [place]. How can I prepare for NEET PG while working?",
+  "key": {
+   "[year]": "2019",
+   "[place]": "Assi Ghat"
+  },
+  "removed": [],
+  "before": {
+   "age": "25 to 30",
+   "work": "doctor"
+  },
+  "after": {
+   "work": "doctor"
+  },
+  "rounds": 2,
+  "stage": "done",
+  "left": [],
+  "lost": [],
+  "seconds": 8.1
+ },
+ {
+  "id": 315,
+  "safe": "Mere pita [name] ji [age] saal ke hain, unhe Civil Hospital [place] me dikhaya. Ghutne ke dard me kya khilau?",
+  "key": {
+   "[name]": "Ramesh",
+   "[age]": "72",
+   "[place]": "Ahmedabad"
+  },
+  "removed": [],
+  "before": {
+   "city": "Ahmedabad"
+  },
+  "after": {},
+  "rounds": 1,
+  "stage": "done",
+  "left": [],
+  "lost": [
+   "72"
+  ],
+  "seconds": 6.61
+ },
+ {
+  "id": 316,
+  "safe": "मेरा बेटा [name] कक्षा 5 में है, गणित से डरता है। हम [place] में रहते हैं। उसे कैसे पढ़ाऊँ?",
+  "key": {
+   "[name]": "आरव",
+   "[place]": "जोधपुर"
+  },
+  "removed": [],
+  "before": {
+   "city": "Jodhpur"
+  },
+  "after": {},
+  "rounds": 1,
+  "stage": "done",
+  "left": [],
+  "lost": [],
+  "seconds": 6.25
+ },
+ {
+  "id": 317,
+  "safe": "Main [company] me delivery karta hoon, [place] area me. Bike ka mileage kaise badhau?",
+  "key": {
+   "[company]": "Swiggy",
+   "[place]": "Kothrud"
+  },
+  "removed": [],
+  "before": {
+   "city": "Bengaluru",
+   "work": "delivery"
+  },
+  "after": {
+   "work": "delivery rider"
+  },
+  "rounds": 1,
+  "stage": "done",
+  "left": [],
+  "lost": [],
+  "seconds": 6.51
+ },
+ {
+  "id": 318,
+  "safe": "Translate to Hindi: The train is two hours late, please wait.",
+  "key": {},
+  "removed": [],
+  "before": {},
+  "after": {},
+  "rounds": 1,
+  "stage": "done",
+  "left": [],
+  "lost": [],
+  "seconds": 5.69
+ },
+ {
+  "id": 319,
+  "safe": "I turned [age] in March and moved to [place] with my wife [name]. What hobbies are good after retirement?",
+  "key": {
+   "[age]": "61",
+   "[place]": "Dehradun",
+   "[name]": "Meera"
+  },
+  "removed": [],
+  "before": {
+   "city": "Dehradun",
+   "age": "60 to 70",
+   "work": "retired"
+  },
+  "after": {},
+  "rounds": 1,
+  "stage": "done",
+  "left": [],
+  "lost": [],
+  "seconds": 5.59
+ },
+ {
+  "id": 320,
+  "safe": "मैं [name], [place 1] में [place 2] सिखाती हूँ, 20 साल हो गए। ऑनलाइन क्लास कैसे शुरू करूँ?",
+  "key": {
+   "[name]": "रीना",
+   "[place 1]": "लखनऊ",
+   "[place 2]": "चिकनकारी"
+  },
+  "removed": [],
+  "before": {
+   "city": "Lucknow",
+   "age": "18 to 25",
+   "work": "chicken cooking instructor"
+  },
+  "after": {
+   "age": "20",
+   "work": "teaching"
+  },
+  "rounds": 2,
+  "stage": "done",
+  "left": [],
+  "lost": [
+   "चिकनकारी"
+  ],
+  "seconds": 9.84
+ }
+]

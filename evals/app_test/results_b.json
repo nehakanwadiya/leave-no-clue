@@ -1,0 +1,282 @@
+[
+ {
+  "id": 401,
+  "safe": "मैं [name] हूँ, [place] में पीतल की नक्काशी करता हूँ, 18 साल हो गए। विदेश में सामान कैसे बेचूँ?",
+  "key": {
+   "[name]": "फ़रीद",
+   "[place]": "मुरादाबाद"
+  },
+  "removed": [],
+  "before": {
+   "city": "Muradabad",
+   "age": "18 to 20",
+   "work": "metalwork engraving / brass inlay work"
+  },
+  "after": {
+   "age": "18 to 19",
+   "work": "jewellery engraving"
+  },
+  "rounds": 1,
+  "stage": "done",
+  "left": [],
+  "lost": [],
+  "seconds": 7.47
+ },
+ {
+  "id": 402,
+  "safe": "मैं [place] में हलवाई हूँ और मेरी उम्र [age] है। शुगर वालों के लिए कौन सी मिठाई बनाऊँ?",
+  "key": {
+   "[place]": "गोरखपुर",
+   "[age]": "48"
+  },
+  "removed": [],
+  "before": {
+   "city": "Gorakhpur",
+   "work": "halwai (sweet maker)"
+  },
+  "after": {},
+  "rounds": 1,
+  "stage": "done",
+  "left": [],
+  "lost": [],
+  "seconds": 6.84
+ },
+ {
+  "id": 403,
+  "safe": "मैं लोहार हूँ, [place] के पास रहता हूँ। वेल्डिंग सीखने में कितना समय लगता है?",
+  "key": {
+   "[place]": "बीकानेर"
+  },
+  "removed": [],
+  "before": {
+   "city": "Bikaner",
+   "work": "welder"
+  },
+  "after": {},
+  "rounds": 1,
+  "stage": "done",
+  "left": [],
+  "lost": [],
+  "seconds": 6.4
+ },
+ {
+  "id": 404,
+  "safe": "My mother [name] is 68 and has high blood pressure. We live in [place]. What light dinner is good for her?",
+  "key": {
+   "[name]": "Lakshmi",
+   "[place]": "Madurai"
+  },
+  "removed": [],
+  "before": {
+   "city": "Madurai"
+  },
+  "after": {},
+  "rounds": 1,
+  "stage": "done",
+  "left": [],
+  "lost": [],
+  "seconds": 6.53
+ },
+ {
+  "id": 405,
+  "safe": "Meri beti [name] 3 saal ki hai, bolna late shuru kiya. Hum [place] me rehte hain. Kya karna chahiye?",
+  "key": {
+   "[name]": "Riya",
+   "[place]": "Bhilai"
+  },
+  "removed": [],
+  "before": {
+   "city": "Bhilai"
+  },
+  "after": {},
+  "rounds": 1,
+  "stage": "done",
+  "left": [],
+  "lost": [],
+  "seconds": 6.57
+ },
+ {
+  "id": 406,
+  "safe": "Main Imran, [age] saal ka electrician, [place] se. Ghar ki wiring ka estimate kaise banate hain?",
+  "key": {
+   "[age]": "29",
+   "[place]": "Aligarh"
+  },
+  "removed": [],
+  "before": {
+   "city": "Aligarh",
+   "age": "25 to 35",
+   "work": "electrician"
+  },
+  "after": {
+   "work": "electrician"
+  },
+  "rounds": 1,
+  "stage": "done",
+  "left": [
+   "Imran"
+  ],
+  "lost": [],
+  "seconds": 7.01
+ },
+ {
+  "id": 407,
+  "safe": "I am Joseph, a fisherman from [place]. I have 25 years of experience. How do I read a weather chart?",
+  "key": {
+   "[place]": "Kollam"
+  },
+  "removed": [],
+  "before": {
+   "city": "Kollam",
+   "age": "20 to 30",
+   "work": "fisherman"
+  },
+  "after": {
+   "work": "fisherman"
+  },
+  "rounds": 1,
+  "stage": "done",
+  "left": [
+   "Joseph"
+  ],
+  "lost": [],
+  "seconds": 5.71
+ },
+ {
+  "id": 408,
+  "safe": "Mera naam [name] hai, M.Com kiya hai [place] se. Bank ki job ke liye resume me kya likhu?",
+  "key": {
+   "[name]": "Tanvi",
+   "[place]": "Nagpur"
+  },
+  "removed": [],
+  "before": {
+   "city": "Nagpur",
+   "age": "18 to 25",
+   "work": "student"
+  },
+  "after": {
+   "work": "student"
+  },
+  "rounds": 1,
+  "stage": "done",
+  "left": [],
+  "lost": [],
+  "seconds": 5.47
+ },
+ {
+  "id": 409,
+  "safe": "I'm [age] and I drive a school van in [place]. My back hurts after long trips. Any stretches?",
+  "key": {
+   "[age]": "52",
+   "[place]": "Siliguri"
+  },
+  "removed": [],
+  "before": {
+   "city": "Siliguri",
+   "age": "50 to 60",
+   "work": "school van driver"
+  },
+  "after": {
+   "work": "school driver"
+  },
+  "rounds": 1,
+  "stage": "done",
+  "left": [],
+  "lost": [],
+  "seconds": 5.8
+ },
+ {
+  "id": 410,
+  "safe": "Write a birthday wish for my friend [name] who loves cricket.",
+  "key": {
+   "[name]": "Arjun"
+  },
+  "removed": [],
+  "before": {},
+  "after": {},
+  "rounds": 1,
+  "stage": "done",
+  "left": [],
+  "lost": [],
+  "seconds": 4.78
+ },
+ {
+  "id": 411,
+  "safe": "Main [company] me job karti hoon, [place] me. Boss ko salary badhane ke liye mail likh do.",
+  "key": {
+   "[company]": "Wipro",
+   "[place]": "Electronic City"
+  },
+  "removed": [],
+  "before": {
+   "city": "Bengaluru",
+   "work": "IT professional"
+  },
+  "after": {},
+  "rounds": 1,
+  "stage": "done",
+  "left": [],
+  "lost": [],
+  "seconds": 5.87
+ },
+ {
+  "id": 412,
+  "safe": "Paneer butter masala banane ka aasan tarika batao, 4 logon ke liye.",
+  "key": {},
+  "removed": [],
+  "before": {},
+  "after": {},
+  "rounds": 1,
+  "stage": "done",
+  "left": [],
+  "lost": [],
+  "seconds": 4.82
+ },
+ {
+  "id": 413,
+  "safe": "मेरे दादा जी 80 साल के हैं और उन्हें सुनाई कम देता है। हम [place] में रहते हैं। कान की मशीन कैसे चुनें?",
+  "key": {
+   "[place]": "ग्वालियर"
+  },
+  "removed": [],
+  "before": {
+   "city": "Gwalior"
+  },
+  "after": {},
+  "rounds": 1,
+  "stage": "done",
+  "left": [],
+  "lost": [],
+  "seconds": 6.34
+ },
+ {
+  "id": 414,
+  "safe": "My number is [phone no] and my email is [email]. Write a leave application for two days.",
+  "key": {
+   "[phone no]": "90000 00055",
+   "[email]": "neelam.test@example.com"
+  },
+  "removed": [],
+  "before": {},
+  "after": {},
+  "rounds": 1,
+  "stage": "done",
+  "left": [],
+  "lost": [],
+  "seconds": 4.82
+ },
+ {
+  "id": 415,
+  "safe": "Explain photosynthesis to a class 7 student in simple words.",
+  "key": {},
+  "removed": [],
+  "before": {},
+  "after": {},
+  "rounds": 1,
+  "stage": "done",
+  "left": [],
+  "lost": [],
+  "seconds": 4.87
+ }
+]

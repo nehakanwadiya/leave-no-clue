@@ -1,0 +1,150 @@
+[
+ {
+  "id": 501,
+  "safe": "I'm [name] and I run a tyre shop in [place]. How do I reply to a bad review?",
+  "key": {
+   "[name]": "Harpreet",
+   "[place]": "Ludhiana"
+  },
+  "removed": [],
+  "before": {
+   "city": "Ludhiana",
+   "work": "tyre shop owner"
+  },
+  "after": {
+   "work": "tyre shop owner"
+  },
+  "rounds": 1,
+  "stage": "done",
+  "left": [],
+  "lost": [],
+  "seconds": 7.32
+ },
+ {
+  "id": 502,
+  "safe": "Main [name] hoon, [place] me cook ka kaam karta hoon. Naya menu kaise banau?",
+  "key": {
+   "[name]": "Farhan",
+   "[place]": "Indore"
+  },
+  "removed": [],
+  "before": {
+   "city": "Indore",
+   "work": "cook"
+  },
+  "after": {
+   "work": "cook"
+  },
+  "rounds": 1,
+  "stage": "done",
+  "left": [],
+  "lost": [],
+  "seconds": 6.66
+ },
+ {
+  "id": 503,
+  "safe": "main [name] hoon, [age] saal ka, [place] me gym trainer hoon. diet plan ka format batao",
+  "key": {
+   "[name]": "sonu",
+   "[age]": "26",
+   "[place]": "meerut"
+  },
+  "removed": [],
+  "before": {
+   "city": "Meerut",
+   "age": "20 to 30",
+   "work": "gym trainer"
+  },
+  "after": {},
+  "rounds": 1,
+  "stage": "done",
+  "left": [],
+  "lost": [],
+  "seconds": 7.58
+ },
+ {
+  "id": 504,
+  "safe": "Hi, this is [name] from [place]. Please make this polite: send the money today.",
+  "key": {
+   "[name]": "Nandini",
+   "[place]": "Thrissur"
+  },
+  "removed": [],
+  "before": {
+   "city": "Thrissur"
+  },
+  "after": {},
+  "rounds": 1,
+  "stage": "done",
+  "left": [],
+  "lost": [],
+  "seconds": 6.82
+ },
+ {
+  "id": 505,
+  "safe": "मेरा नाम [name] है और मैं [place] में फूल बेचती हूँ। फूल ज़्यादा दिन ताज़ा कैसे रखूँ?",
+  "key": {
+   "[name]": "गीता",
+   "[place]": "उज्जैन"
+  },
+  "removed": [],
+  "before": {
+   "city": "Ujjain",
+   "work": "flower seller"
+  },
+  "after": {
+   "work": "flower seller"
+  },
+  "rounds": 1,
+  "stage": "done",
+  "left": [],
+  "lost": [],
+  "seconds": 7.26
+ },
+ {
+  "id": 506,
+  "safe": "I am a widow and I live alone in [place]. My neighbour [name] helps me. How do I thank him?",
+  "key": {
+   "[place]": "Panaji",
+   "[name]": "Ravi"
+  },
+  "removed": [],
+  "before": {},
+  "after": {},
+  "rounds": 1,
+  "stage": "done",
+  "left": [],
+  "lost": [],
+  "seconds": 6.58
+ },
+ {
+  "id": 507,
+  "safe": "Meri umar [age] hai, [place] me saree ka kaam hai, partner [name] paise nahi de raha. Kya karu?",
+  "key": {
+   "[age]": "38",
+   "[place]": "Surat",
+   "[name]": "Jignesh"
+  },
+  "removed": [],
+  "before": {},
+  "after": {},
+  "rounds": 1,
+  "stage": "done",
+  "left": [],
+  "lost": [],
+  "seconds": 7.37
+ },
+ {
+  "id": 508,
+  "safe": "Give me five names for a new bakery.",
+  "key": {},
+  "removed": [],
+  "before": {},
+  "after": {},
+  "rounds": 1,
+  "stage": "done",
+  "left": [],
+  "lost": [],
+  "seconds": 6.19
+ }
+]

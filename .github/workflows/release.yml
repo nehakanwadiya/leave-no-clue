@@ -1,0 +1,64 @@
+# Every change is tested. A change on the main branch goes online only if all tests pass.
+# No secret key is stored: Hugging Face trusts this file through its "Trusted Publishers" setting.
+name: Test and release
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+
+jobs:
+  code-tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6.3.0
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: requirements*.txt
+      - run: pip install -r requirements.txt -r requirements-dev.txt
+      - run: python -m pytest -q
+
+  hosted-tests:
+    # Runs the Hugging Face version with a tiny fake model, so it needs no graphics card.
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6.3.0
+        with:
+          python-version: "3.12"
+      - run: pip install torch==2.13.0 --index-url https://download.pytorch.org/whl/cpu
+      - run: pip install -r requirements.txt -r requirements-dev.txt -r space/requirements.txt spaces
+      - run: python -m pytest -q tests/test_hosted.py
+
+  release:
+    needs: [code-tests, hosted-tests]
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main' && vars.HF_SPACE != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    permissions:
+      contents: read
+      id-token: write # lets Hugging Face check that the upload comes from this file
+    env:
+      HF_SPACE: ${{ vars.HF_SPACE }}
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6.3.0
+        with:
+          python-version: "3.12"
+      - run: pip install huggingface_hub==2.9.0
+      - run: python -m release.build build
+      - name: Upload to Hugging Face
+        run: HF_OIDC_RESOURCE="spaces/$HF_SPACE" hf upload "$HF_SPACE" build . --repo-type space --delete "*" --commit-message "Release ${GITHUB_SHA::7}"
+      - name: Check that the live website works
+        run: python -m release.check_live "$HF_SPACE"

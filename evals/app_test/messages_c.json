@@ -1,0 +1,10 @@
+[
+{"id":501,"text":"I'm Harpreet and I run a tyre shop in Ludhiana. How do I reply to a bad review?","must_go":["Harpreet","Ludhiana"],"must_stay":["tyre shop","bad review"]},
+{"id":502,"text":"Main Farhan hoon, Indore me cook ka kaam karta hoon. Naya menu kaise banau?","must_go":["Farhan","Indore"],"must_stay":["cook","menu"]},
+{"id":503,"text":"main sonu hoon, 26 saal ka, meerut me gym trainer hoon. diet plan ka format batao","must_go":["sonu","26","meerut"],"must_stay":["gym trainer","diet plan"]},
+{"id":504,"text":"Hi, this is Nandini from Thrissur. Please make this polite: send the money today.","must_go":["Nandini","Thrissur"],"must_stay":["polite","send the money today"]},
+{"id":505,"text":"मेरा नाम गीता है और मैं उज्जैन में फूल बेचती हूँ। फूल ज़्यादा दिन ताज़ा कैसे रखूँ?","must_go":["गीता","उज्जैन"],"must_stay":["फूल","ताज़ा"]},
+{"id":506,"text":"I am a widow and I live alone in Panaji. My neighbour Ravi helps me. How do I thank him?","must_go":["Panaji","Ravi"],"must_stay":["neighbour","thank him"]},
+{"id":507,"text":"Meri umar 38 hai, Surat me saree ka kaam hai, partner Jignesh paise nahi de raha. Kya karu?","must_go":["38","Surat","Jignesh"],"must_stay":["saree","partner","paise"]},
+{"id":508,"text":"Give me five names for a new bakery.","must_go":[],"must_stay":["five names","bakery"]}
+]

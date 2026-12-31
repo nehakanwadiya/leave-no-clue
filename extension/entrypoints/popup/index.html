@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="color-scheme" content="light dark" />
+    <title>Leave No Clue</title>
+    <link rel="stylesheet" href="./style.css" />
+    <script type="module" src="./main.ts"></script>
+  </head>
+  <body>
+    <h1>Leave No <mark>Clue</mark></h1>
+    <label class="switch"><input type="checkbox" role="switch" id="on" /> <span>Hide my details on ChatGPT</span></label>
+    <p id="state" role="status"></p>
+    <section id="kept" hidden>
+      <h2>Words you chose not to hide</h2>
+      <ul id="words"></ul>
+    </section>
+    <p class="small">Everything happens inside this browser. The extension sends nothing anywhere.</p>
+  </body>
+</html>

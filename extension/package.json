@@ -1,0 +1,32 @@
+{
+  "name": "leave-no-clue",
+  "description": "Hides your private details before you send a message to ChatGPT",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "build": "wxt build",
+    "zip": "wxt zip",
+    "check": "wxt prepare && tsc --noEmit",
+    "test": "vitest run --dir tests/unit",
+    "measure": "esbuild tests/measure.ts --bundle --platform=node --format=esm --outfile=.output/measure.mjs --log-level=warning && node .output/measure.mjs",
+    "test:browser": "wxt build && playwright test"
+  },
+  "dependencies": {
+    "indicmask": "0.2.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.66.1",
+    "@types/node": "26.6.12",
+    "esbuild": "0.28.2",
+    "jsdom": "29.1.1",
+    "prosemirror-commands": "1.7.3",
+    "prosemirror-keymap": "1.2.3",
+    "prosemirror-schema-basic": "1.2.5",
+    "prosemirror-state": "1.4.4",
+    "prosemirror-view": "1.46.0",
+    "typescript": "7.1.2",
+    "vitest": "5.1.2",
+    "wxt": "0.21.5"
+  }
+}

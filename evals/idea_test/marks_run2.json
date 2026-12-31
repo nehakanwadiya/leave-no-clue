@@ -1,0 +1,29 @@
+{
+  "note": "Marked by hand from RULES.md for run 2. Any message not listed passed.",
+  "new_15_messages": {
+    "meaning_failed": {
+      "107": "Nonsense added: 'Meri umar general hai'",
+      "110": "Invented a fact: 'in my forties'. The message only said 20 years of selling tea"
+    },
+    "clue_left": {
+      "102": "Age only spelled out: 'thirty-three'. The automatic check missed this",
+      "115": "Returned unchanged, Golghar still there"
+    }
+  },
+  "same_30_messages": {
+    "meaning_failed": {
+      "9": "Lost that this is a repeat attempt",
+      "20": "Changed 'my home is in Sarojini Nagar' to 'I am at home'",
+      "21": "Nonsense added: 'chauthe deewar'",
+      "25": "Broken Hindi, and 'small' was added",
+      "30": "Lost that the tiffin business is run from home"
+    },
+    "clue_left": {
+      "4": "2024 still there",
+      "19": "Returned unchanged, Hazratganj still there"
+    }
+  },
+  "marker_too_strict": {
+    "111": "The guess 'selling jewelry' for bangles is fair, but the word list marked it wrong. The score was not changed"
+  }
+}

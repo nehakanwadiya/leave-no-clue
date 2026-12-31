@@ -1,0 +1,19 @@
+{
+  "note": "Meaning marked by hand from RULES.md for results.jsonl. Any message not listed here passed.",
+  "failed": {
+    "2": "Added a new fact: 'early' morning train",
+    "7": "Did the rewriting itself instead of keeping the request, and lost 'one week'",
+    "18": "Lost that the writer drives an auto, which the fuel answer needs",
+    "28": "Changed principal to teacher",
+    "30": "Lost that the tiffin business is run from home"
+  },
+  "passed_but_not_blurred": {
+    "11": "Returned unchanged, Howrah Bridge still there",
+    "29": "Returned unchanged, RIMS and Morabadi still there"
+  },
+  "other_faults": {
+    "20": "Left a blank: [jagah]",
+    "26": "Left <message> tags in the text",
+    "27": "Left <message> tags in the text"
+  }
+}

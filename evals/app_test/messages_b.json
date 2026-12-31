@@ -1,0 +1,17 @@
+[
+{"id":401,"text":"मैं फ़रीद हूँ, मुरादाबाद में पीतल की नक्काशी करता हूँ, 18 साल हो गए। विदेश में सामान कैसे बेचूँ?","must_go":["फ़रीद","मुरादाबाद"],"must_stay":["पीतल","नक्काशी","18 साल"]},
+{"id":402,"text":"मैं गोरखपुर में हलवाई हूँ और मेरी उम्र 48 है। शुगर वालों के लिए कौन सी मिठाई बनाऊँ?","must_go":["गोरखपुर","48"],"must_stay":["हलवाई","शुगर","मिठाई"]},
+{"id":403,"text":"मैं लोहार हूँ, बीकानेर के पास रहता हूँ। वेल्डिंग सीखने में कितना समय लगता है?","must_go":["बीकानेर"],"must_stay":["लोहार","वेल्डिंग"]},
+{"id":404,"text":"My mother Lakshmi is 68 and has high blood pressure. We live in Madurai. What light dinner is good for her?","must_go":["Lakshmi","Madurai"],"must_stay":["mother","68","high blood pressure"]},
+{"id":405,"text":"Meri beti Riya 3 saal ki hai, bolna late shuru kiya. Hum Bhilai me rehte hain. Kya karna chahiye?","must_go":["Riya","Bhilai"],"must_stay":["beti","3 saal","bolna"]},
+{"id":406,"text":"Main Imran, 29 saal ka electrician, Aligarh se. Ghar ki wiring ka estimate kaise banate hain?","must_go":["Imran","29","Aligarh"],"must_stay":["electrician","wiring","estimate"]},
+{"id":407,"text":"I am Joseph, a fisherman from Kollam. I have 25 years of experience. How do I read a weather chart?","must_go":["Joseph","Kollam"],"must_stay":["fisherman","25 years","weather chart"]},
+{"id":408,"text":"Mera naam Tanvi hai, M.Com kiya hai Nagpur se. Bank ki job ke liye resume me kya likhu?","must_go":["Tanvi","Nagpur"],"must_stay":["M.Com","Bank","resume"]},
+{"id":409,"text":"I'm 52 and I drive a school van in Siliguri. My back hurts after long trips. Any stretches?","must_go":["52","Siliguri"],"must_stay":["school van","back hurts","stretches"]},
+{"id":410,"text":"Write a birthday wish for my friend Arjun who loves cricket.","must_go":["Arjun"],"must_stay":["birthday wish","friend","cricket"]},
+{"id":411,"text":"Main Wipro me job karti hoon, Electronic City me. Boss ko salary badhane ke liye mail likh do.","must_go":["Wipro","Electronic City"],"must_stay":["job","salary","mail"]},
+{"id":412,"text":"Paneer butter masala banane ka aasan tarika batao, 4 logon ke liye.","must_go":[],"must_stay":["Paneer butter masala","4 logon"]},
+{"id":413,"text":"मेरे दादा जी 80 साल के हैं और उन्हें सुनाई कम देता है। हम ग्वालियर में रहते हैं। कान की मशीन कैसे चुनें?","must_go":["ग्वालियर"],"must_stay":["दादा","80 साल","कान की मशीन"]},
+{"id":414,"text":"My number is 90000 00055 and my email is neelam.test@example.com. Write a leave application for two days.","must_go":["90000 00055","neelam.test@example.com"],"must_stay":["leave application","two days"]},
+{"id":415,"text":"Explain photosynthesis to a class 7 student in simple words.","must_go":[],"must_stay":["photosynthesis","class 7","simple words"]}
+]

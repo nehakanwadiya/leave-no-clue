@@ -1,0 +1,15 @@
+body {width:280px; margin:0; padding:16px; box-sizing:border-box; font:14px/1.45 system-ui,'Segoe UI',sans-serif; color:#16202c; background:#fff}
+h1 {font-size:18px; margin:0 0 14px} h2 {font-size:13px; margin:14px 0 4px}
+mark {background:#ffd43b; color:#16202c; padding:0 5px; border-radius:3px}
+.switch {display:flex; align-items:center; gap:10px; font-weight:600; cursor:pointer}
+.switch input {appearance:none; flex:none; width:38px; height:22px; margin:0; border-radius:11px; background:#8b97a5; position:relative; cursor:pointer}
+.switch input::after {content:''; position:absolute; top:3px; left:3px; width:16px; height:16px; border-radius:50%; background:#fff; transition:left .12s}
+.switch input:checked {background:#16202c} .switch input:checked::after {left:19px; background:#ffd43b}
+.switch input:focus-visible, button:focus-visible {outline:2px solid #1864ab; outline-offset:2px}
+p {margin:8px 0 0; color:#4b5563} .small {font-size:12px; margin-top:14px}
+ul {list-style:none; margin:0; padding:0} li {display:flex; justify-content:space-between; align-items:center; padding:3px 0; overflow-wrap:anywhere}
+button {font:inherit; font-size:13px; color:inherit; background:none; border:0; text-decoration:underline; cursor:pointer; white-space:nowrap}
+@media (prefers-color-scheme:dark) {
+  body {color:#e8edf3; background:#18212c} p {color:#aab6c3}
+  .switch input {background:#566372} .switch input:checked {background:#3b4856}
+}

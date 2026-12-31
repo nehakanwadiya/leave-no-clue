@@ -1,0 +1,19 @@
+{
+  "note": "Marked by hand from the run 3 rules in RULES.md. Any message not listed passed.",
+  "fresh_15_blurring_failed": {
+    "202": "Changed the age from 29 to thirty",
+    "206": "Lost that it is a hostel",
+    "213": "Broken sentence: 'my age is'"
+  },
+  "fresh_15_brackets_failed": {},
+  "fresh_15_brackets_faults": {
+    "210": "Dropped 'sirf' from 'only 5 children'. Fixed after the run",
+    "215": "Lal Qile was not hidden. Fixed after the run"
+  },
+  "earlier_15_brackets_failed": {
+    "115": "Hid the B.Ed. course as [place]"
+  },
+  "earlier_15_brackets_faults": {
+    "110": "'20 years of selling tea' was labelled [age]"
+  }
+}

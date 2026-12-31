@@ -1,0 +1,18 @@
+# Secrets
+.env
+
+# Python website
+.venv*/
+__pycache__/
+.pytest_cache/
+.gradio/
+.cache/
+build/
+
+# Browser extension
+node_modules/
+.output/
+.wxt/
+
+# Local settings
+.claude/

@@ -1,0 +1,22 @@
+[
+{"id":301,"text":"Main Rahul Verma hoon, B.Ed kar raha hoon Allahabad me. Teaching practice ka lesson plan kaise banau?","must_go":["Rahul","Verma","Allahabad"],"must_stay":["B.Ed","lesson plan"]},
+{"id":302,"text":"I have been a plumber for 12 years in Coimbatore. My friend Suresh says I should start a company. Should I?","must_go":["Coimbatore","Suresh"],"must_stay":["plumber","12 years"]},
+{"id":303,"text":"Mera naam Kavita hai, main 34 ki hoon. 9 saal se beauty parlour chala rahi hoon. Naye customer kaise laau?","must_go":["Kavita","34"],"must_stay":["9 saal","beauty parlour"]},
+{"id":304,"text":"I work at Infosys in Mysuru and my manager Deepa rejects my leave. Write a polite email to her.","must_go":["Infosys","Mysuru","Deepa"],"must_stay":["manager","leave","polite email"]},
+{"id":305,"text":"मेरा नाम मोहन है, मैं कानपुर में 15 साल से मोची हूँ। दुकान के लिए लोन कैसे लूँ?","must_go":["मोहन","कानपुर"],"must_stay":["15 साल","मोची","लोन"]},
+{"id":306,"text":"My daughter Anaya is 4 and does not eat vegetables. We live in Whitefield. Any simple recipes?","must_go":["Anaya","Whitefield"],"must_stay":["4","vegetables","recipes"]},
+{"id":307,"text":"Main 23 ka hoon, UPSC ki taiyari kar raha hoon Rajinder Nagar me. Roz 6 ghante padhta hoon, kaafi hai kya?","must_go":["23","Rajinder"],"must_stay":["UPSC","6 ghante"]},
+{"id":308,"text":"How do I make an Excel sheet to track the monthly expenses of a family of four?","must_go":[],"must_stay":["Excel","monthly expenses","four"]},
+{"id":309,"text":"Meri behen Pooja ki shaadi 12 tarikh ko Udaipur me hai. Uske liye ek chhoti si speech likh do.","must_go":["Pooja","Udaipur"],"must_stay":["behen","shaadi","speech"]},
+{"id":310,"text":"I am the only lady doctor in Khargone and I am 45. How do I manage 80 patients a day?","must_go":["Khargone","45"],"must_stay":["doctor","80 patients"]},
+{"id":311,"text":"मैं 27 साल की हूँ और टीसीएस में काम करती हूँ, पुणे में रहती हूँ। ऑफिस का तनाव कैसे कम करूँ?","must_go":["27","टीसीएस","पुणे"],"must_stay":["ऑफिस","तनाव"]},
+{"id":312,"text":"Mahatma Gandhi par 5 line ka nibandh likho.","must_go":[],"must_stay":["Mahatma Gandhi","5 line"]},
+{"id":313,"text":"Mera phone 90000 00044 hai aur OTP 482913 aaya hai. Yeh message asli hai ya fraud?","must_go":["90000 00044","482913"],"must_stay":["OTP","fraud"]},
+{"id":314,"text":"I completed MBBS in 2019 and I practise near Assi Ghat. How can I prepare for NEET PG while working?","must_go":["2019","Assi"],"must_stay":["MBBS","NEET PG"]},
+{"id":315,"text":"Mere pita Ramesh ji 72 saal ke hain, unhe Civil Hospital Ahmedabad me dikhaya. Ghutne ke dard me kya khilau?","must_go":["Ramesh","Ahmedabad"],"must_stay":["pita","72","Ghutne"]},
+{"id":316,"text":"मेरा बेटा आरव कक्षा 5 में है, गणित से डरता है। हम जोधपुर में रहते हैं। उसे कैसे पढ़ाऊँ?","must_go":["आरव","जोधपुर"],"must_stay":["कक्षा 5","गणित"]},
+{"id":317,"text":"Main Swiggy me delivery karta hoon, Kothrud area me. Bike ka mileage kaise badhau?","must_go":["Kothrud"],"must_stay":["delivery","Bike","mileage"]},
+{"id":318,"text":"Translate to Hindi: The train is two hours late, please wait.","must_go":[],"must_stay":["Translate to Hindi","two hours late"]},
+{"id":319,"text":"I turned 61 in March and moved to Dehradun with my wife Meera. What hobbies are good after retirement?","must_go":["61","Dehradun","Meera"],"must_stay":["wife","hobbies","retirement"]},
+{"id":320,"text":"मैं रीना, लखनऊ में चिकनकारी सिखाती हूँ, 20 साल हो गए। ऑनलाइन क्लास कैसे शुरू करूँ?","must_go":["रीना","लखनऊ"],"must_stay":["चिकनकारी","20 साल","ऑनलाइन"]}
+]
